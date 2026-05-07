@@ -17,3 +17,4 @@ __pycache__/
 # İşletim sistemi dosyaları
 .DS_Store
 Thumbs.db.idea/
+.idea/
