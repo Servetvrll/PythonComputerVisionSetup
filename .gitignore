@@ -1,0 +1,19 @@
+# Sanal ortam (En önemlisi, binlerce gereksiz dosya içerir)
+.venv/
+venv/
+env/
+
+# PyTorch modelleri (Genellikle çok büyük oldukları için GitHub'a atılmaz, DVC gibi araçlar kullanılır)
+# Ancak modeliniz küçükse (birkaç MB) kalabilir. Yine de standart dışarıda tutmaktır.
+models/*.pth
+
+# Veri setleri (Yüzlerce MB veya GB olabilir, repoyu şişirir)
+data/desert101/
+
+# Python derleme dosyaları
+__pycache__/
+*.py[cod]
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
